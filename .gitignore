@@ -1,0 +1,219 @@
+# ============================================
+
+# Python
+
+# ============================================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+
+# Arquivos gerados por builds
+
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============================================
+
+# Ambientes virtuais
+
+# ============================================
+
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================
+
+# Variáveis de ambiente e segredos
+
+# ============================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ============================================
+
+# Testes e cobertura
+
+# ============================================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.tox/
+.nox/
+
+# ============================================
+
+# Type checking e análise estática
+
+# ============================================
+
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ============================================
+
+# Jupyter Notebook
+
+# ============================================
+
+.ipynb_checkpoints/
+
+# ============================================
+
+# IDEs e editores
+
+# ============================================
+
+# Visual Studio Code
+
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+
+.idea/
+*.iml
+
+# Sublime Text
+
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+
+# Sistema operacional
+
+# ============================================
+
+# macOS
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Linux
+
+*~
+
+# ============================================
+
+# Logs e arquivos temporários
+
+# ============================================
+
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ============================================
+
+# Bancos de dados locais
+
+# ============================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+
+# Arquivos locais do projeto
+
+# ============================================
+
+output/
+outputs/
+results/
+cache/
+.cache/
+
+# ============================================
+
+# Ferramentas de gerenciamento de dependências
+
+# ============================================
+
+# Poetry
+
+poetry.toml
+
+# PDM
+
+.pdm-python
+.pdm-build/
+**pypackages**/
+
+# Pipenv
+
+# Pipfile.lock pode ser versionado em aplicações.
+
+# Descomente a linha abaixo apenas se não quiser versioná-lo.
+
+# Pipfile.lock
+
+# ============================================
+
+# Arquivos específicos dos desafios
+
+# ============================================
+
+# Entradas e saídas temporárias geradas pelos scripts
+
+challenges/**/output/
+challenges/**/outputs/
+challenges/**/temp/
+challenges/**/tmp/
+
+# Arquivos de teste locais
+
+challenges/**/test-local.*
+challenges/**/local.*
